@@ -40,10 +40,6 @@ function Toolstack() {
         <i class="ci ci-8x ci-invert ci-aws"></i>
         <div className="tech-label">AWS</div>
       </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <i class="ci ci-8x ci-azure"></i>
-        <div className="tech-label">Azure</div>
-      </Col>
     </Row>
   );
 }

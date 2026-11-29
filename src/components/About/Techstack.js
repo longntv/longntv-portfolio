@@ -21,18 +21,6 @@ function Techstack() {
         <div className="tech-label">Node.js</div>
       </Col>
       <Col xs={4} md={2} className="tech-icons">
-        <i class="ci ci-8x ci-typescript"></i>
-        <div className="tech-label">TypeScript</div>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <i class="ci ci-8x ci-vuejs"></i>
-        <div className="tech-label">Vue.js</div>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <i class="ci ci-8x ci-reactnative"></i>
-        <div className="tech-label">React Native</div>
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
         <i class="ci ci-8x ci-invert ci-mysql"></i>
         <div className="tech-label">MySQL</div>
       </Col>
