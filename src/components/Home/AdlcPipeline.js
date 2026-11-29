@@ -11,12 +11,6 @@ const steps = [
   { icon: FaUserCheck, title: "Human approval", text: "An engineer approves every gate. The AI never ships on its own." },
 ];
 
-const stats = [
-  { value: "15", label: "years in software" },
-  { value: "Millions", label: "of sensor readings ingested" },
-  { value: "13+", label: "device types monitored in real time" },
-  { value: "~3×", label: "smaller telemetry rows after redesign" },
-];
 
 function AdlcPipeline() {
   return (
@@ -44,15 +38,6 @@ function AdlcPipeline() {
         <p className="adlc-tagline">
           AI writes the code. <span className="primary">Engineers own the decisions.</span>
         </p>
-
-        <div className="adlc-stats">
-          {stats.map(({ value, label }) => (
-            <div className="adlc-stat" key={label}>
-              <div className="adlc-stat-value primary">{value}</div>
-              <div className="adlc-stat-label">{label}</div>
-            </div>
-          ))}
-        </div>
 
       </Container>
     </Container>

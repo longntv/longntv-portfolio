@@ -7,6 +7,13 @@ import {
 import { FaLinkedinIn, FaStackOverflow } from "react-icons/fa";
 import Focus from "./Focus";
 
+const stats = [
+  { value: "15", label: "years in software" },
+  { value: "Millions", label: "of sensor readings ingested" },
+  { value: "13+", label: "device types monitored in real time" },
+  { value: "~3×", label: "smaller telemetry rows after redesign" },
+];
+
 function Home2() {
   return (
     <Container fluid className="home-about-section" id="about">
@@ -36,6 +43,14 @@ function Home2() {
             starting with embedded systems and industrial IoT. Beyond code, I lead project
             delivery, run technical interviews, and mentor new engineers through onboarding.
           </p>
+        </div>
+        <div className="adlc-stats">
+          {stats.map(({ value, label }) => (
+            <div className="adlc-stat" key={label}>
+              <div className="adlc-stat-value primary">{value}</div>
+              <div className="adlc-stat-label">{label}</div>
+            </div>
+          ))}
         </div>
         <Focus />
         <Row>
