@@ -16,15 +16,25 @@ function Home2() {
             Why teams <strong className="primary">hire me</strong>
           </h1>
           <p className="intro-lead">
-            I can follow a sensor reading from the firmware on an industrial device all the
-            way to the dashboard, and I design every layer knowing what the next one needs.
+            AI writes code fast. I make sure it is code you can run in production.
           </p>
           <p className="intro-body">
-            <b className="primary">15 years in software</b>: the last five building{" "}
-            <b className="primary">Golang micro-services on AWS</b>, the ten before that on{" "}
-            <b className="primary">embedded systems and industrial IoT platforms</b>. Beyond
-            code, I lead project delivery, run technical interviews, and mentor new engineers
-            through onboarding.
+            My <b className="primary">Go, AWS and Domain-Driven Design</b> experience becomes
+            the guardrails: skills and specs that make the AI follow clean service boundaries
+            and proven patterns, so its output reads like a senior engineer wrote it.{" "}
+            <b className="primary">Security is built into CI/CD</b>, with AI-assisted review on
+            every pull request and pentesting before every release.
+          </p>
+          <p className="intro-body">
+            Distributed systems are designed to fail safely:{" "}
+            <b className="primary">Kafka and message queues with retries, logging, tracing and alerting</b>{" "}
+            built in from the start, with{" "}
+            <b className="primary">InfluxDB for metrics and Apache Doris for analytics</b>.
+          </p>
+          <p className="intro-body">
+            Behind that is <b className="primary">15 years of shipping production systems</b>,
+            starting with embedded systems and industrial IoT. Beyond code, I lead project
+            delivery, run technical interviews, and mentor new engineers through onboarding.
           </p>
         </div>
         <Focus />

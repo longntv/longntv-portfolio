@@ -5,9 +5,9 @@ import { FaFileAlt, FaRobot, FaBug, FaUserCheck } from "react-icons/fa";
 
 const steps = [
   { icon: FaFileAlt, title: "Spec", text: "PRP specs define what to build and how it is verified." },
-  { icon: FaRobot, title: "Build", text: "Claude Code implements, with custom skills as guardrails for design patterns, review and test." },
-  { icon: MdSecurity, title: "Security review", text: "Security checks run in every code review." },
-  { icon: FaBug, title: "Pentest", text: "AI-written code is pentested before release." },
+  { icon: FaRobot, title: "Build", text: "Claude Code implements, guided by skills that enforce Go best practices and DDD boundaries." },
+  { icon: MdSecurity, title: "Security in CI/CD", text: "AI-assisted security review and automated checks run on every pull request." },
+  { icon: FaBug, title: "Pentest", text: "AI-written code is pentested before every release." },
   { icon: FaUserCheck, title: "Human approval", text: "An engineer approves every gate. The AI never ships on its own." },
 ];
 

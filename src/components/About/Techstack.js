@@ -45,6 +45,14 @@ function Techstack() {
         <div className="tech-label">Redis</div>
       </Col>
       <Col xs={4} md={2} className="tech-icons">
+        <i class="ci ci-8x ci-invert ci-kafka"></i>
+        <div className="tech-label">Kafka</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <i class="ci ci-8x ci-influxdb" style={{ filter: "invert(1) hue-rotate(180deg)" }}></i>
+        <div className="tech-label">InfluxDB</div>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
         <i class="ci ci-8x ci-grpc"></i>
         <div className="tech-label">gRPC</div>
       </Col>

@@ -38,10 +38,12 @@ function About() {
                 <dd>Ho Chi Minh City, Vietnam</dd>
                 <dt>Role</dt>
                 <dd>Senior Back-end Engineer · Technical Lead</dd>
-                <dt>Experience</dt>
-                <dd>15 years: embedded and industrial IoT, then Go micro-services on AWS</dd>
                 <dt>Current focus</dt>
                 <dd>Secure AI-driven development lifecycle (ADLC)</dd>
+                <dt>Core stack</dt>
+                <dd>Go, DDD, AWS, Kafka, security in CI/CD</dd>
+                <dt>Experience</dt>
+                <dd>15 years, with a background in embedded and industrial IoT</dd>
                 <dt>Open to</dt>
                 <dd>Senior Back-end and Technical Lead roles</dd>
               </dl>

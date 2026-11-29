@@ -3,20 +3,35 @@ import { Row, Col } from "react-bootstrap";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
 import { MdSecurity } from "react-icons/md";
-import { FaAws, FaRobot, FaMicrochip, FaProjectDiagram } from "react-icons/fa";
-import { SiTerraform } from "react-icons/si";
+import { FaAws, FaRobot, FaMicrochip, FaProjectDiagram, FaDatabase } from "react-icons/fa";
+import { SiTerraform, SiApachekafka } from "react-icons/si";
 import { AiOutlineMail } from "react-icons/ai";
 
 const areas = [
   {
+    icon: FaRobot,
+    title: "AI-driven development",
+    tags: ["Claude Code", "PRP specs", "Custom skills", "Amazon Bedrock", "RAG"],
+  },
+  {
     icon: MdSecurity,
-    title: "Security in ADLC",
-    tags: ["Security review", "Pre-release pentest", "Human-in-the-loop", "Skill guardrails"],
+    title: "Security in CI/CD",
+    tags: ["AI-assisted review", "Security checks per PR", "Pre-release pentest", "Human-in-the-loop"],
   },
   {
     icon: FaProjectDiagram,
-    title: "Micro-services",
+    title: "Go and DDD as AI guardrails",
     tags: ["Go", "DDD", "gRPC", "GraphQL", "REST", "Zero-trust auth"],
+  },
+  {
+    icon: SiApachekafka,
+    title: "Reliable distributed systems",
+    tags: ["Kafka", "Message queues", "Retry and backoff", "Structured logging", "Distributed tracing", "Alerting"],
+  },
+  {
+    icon: FaDatabase,
+    title: "Data and analytics",
+    tags: ["Apache Doris", "InfluxDB", "Time-series ingest", "Metrics monitoring"],
   },
   {
     icon: FaAws,
@@ -24,19 +39,14 @@ const areas = [
     tags: ["Lambda", "DynamoDB", "SQS / SNS", "EventBridge", "RDS", "OpenSearch", "IoT Core"],
   },
   {
-    icon: FaRobot,
-    title: "AI",
-    tags: ["Amazon Bedrock", "RAG", "Claude Code", "PRP specs"],
+    icon: SiTerraform,
+    title: "Infrastructure and delivery",
+    tags: ["Terraform", "Docker", "Kubernetes", "GitHub Actions"],
   },
   {
     icon: FaMicrochip,
-    title: "IoT",
-    tags: ["Millions of readings", "13+ device types", "Real-time monitoring", "Embedded"],
-  },
-  {
-    icon: SiTerraform,
-    title: "Infrastructure as code",
-    tags: ["Terraform", "Docker", "Kubernetes", "GitHub Actions"],
+    title: "Background: industrial IoT",
+    tags: ["Embedded", "Millions of readings", "13+ device types", "Real-time monitoring"],
   },
 ];
 
